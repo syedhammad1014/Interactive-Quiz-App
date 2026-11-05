@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevQuiz | Interactive Tech Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="card">
+            <h1><i class="fas fa-brain"></i> DevQuiz Challenge</h1>
+            <p>Test your expertise in Artificial Intelligence, Python, and Web Development.</p>
+            <div class="category-selector">
+                <button class="btn-category active" data-cat="all">All Domains</button>
+                <button class="btn-category" data-cat="ai">AI / ML</button>
+                <button class="btn-category" data-cat="web">Web Dev</button>
+            </div>
+            <button id="btn-start" class="btn-primary">Start Challenge</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="card hidden">
+            <div class="quiz-header">
+                <span id="question-counter">Question 1/5</span>
+                <span id="timer"><i class="fas fa-clock"></i> <span id="time-left">15</span>s</span>
+            </div>
+            <h2 id="question-text">Question goes here?</h2>
+            <div id="options-container" class="options-grid"></div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="card hidden">
+            <h2>Challenge Complete!</h2>
+            <div class="score-display">
+                <span id="final-score">0</span> / <span id="total-questions">5</span>
+            </div>
+            <p id="score-message">Great effort!</p>
+            <button id="btn-restart" class="btn-primary">Play Again</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
