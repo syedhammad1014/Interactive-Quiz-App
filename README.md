@@ -1,3 +1,5 @@
+![Project Poster](poster.jpg)
+
 # Interactive Quiz App
 
 A responsive, feature-packed interactive quiz application built with modern JavaScript, CSS3 animations, dynamic question banking, and score persistence.
